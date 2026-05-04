@@ -1,0 +1,33 @@
+timestamp,fault_type,file,line,cpu_usage,mem_usage,probable_cause,severity,solution_hint,confidence,backtrace,solution,ml_prediction
+"2026-04-22 18:27:56","Illegal Instruction","",0,0,0,"No specific pattern matched - requires manual analysis","LOW","Use GDB: `gdb ./app core` -> `bt` -> `info registers`. Check system logs and dmesg.",0.3,"Backtrace (6 frames):
+  [0] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xcaaf) [0x628c0ce65aaf]
+  [1] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xbd16) [0x628c0ce64d16]
+  [2] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x983d) [0x628c0ce6283d]
+  [3] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7eefe7c29d90]
+  [4] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7eefe7c29e40]
+  [5] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x86a5) [0x628c0ce616a5]
+","Implement comprehensive error handling","ML Analysis: 30.000000% confidence"
+"2026-04-22 18:27:56","1776875276","2",0,3.72408e+09,0,"No specific pattern matched - requires manual analysis","LOW","Use GDB: `gdb ./app core` -> `bt` -> `info registers`. Check system logs and dmesg.",0.3,"Backtrace (6 frames):
+  [0] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xcaaf) [0x628c0ce65aaf]
+  [1] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xbd16) [0x628c0ce64d16]
+  [2] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x983d) [0x628c0ce6283d]
+  [3] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7eefe7c29d90]
+  [4] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7eefe7c29e40]
+  [5] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x86a5) [0x628c0ce616a5]
+","Implement comprehensive error handling","ML Analysis: 30.000000% confidence"
+"2026-04-22T18:26:30","SIG32","",0,0,0,"No specific pattern matched - requires manual analysis","LOW","Use GDB: `gdb ./app core` -> `bt` -> `info registers`. Check system logs and dmesg.",0.3,"Backtrace (6 frames):
+  [0] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xcaaf) [0x628c0ce65aaf]
+  [1] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xbd16) [0x628c0ce64d16]
+  [2] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x983d) [0x628c0ce6283d]
+  [3] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7eefe7c29d90]
+  [4] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7eefe7c29e40]
+  [5] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x86a5) [0x628c0ce616a5]
+","Implement comprehensive error handling","ML Analysis: 30.000000% confidence"
+"2026-04-22T18:27:56","SIG32","",0,0,0,"No specific pattern matched - requires manual analysis","LOW","Use GDB: `gdb ./app core` -> `bt` -> `info registers`. Check system logs and dmesg.",0.3,"Backtrace (6 frames):
+  [0] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xcaaf) [0x628c0ce65aaf]
+  [1] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0xbd16) [0x628c0ce64d16]
+  [2] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x983d) [0x628c0ce6283d]
+  [3] /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7eefe7c29d90]
+  [4] /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7eefe7c29e40]
+  [5] /home/dghriss@actia.local/Bureau/pfe/w12_test/test_separated/crash_analyzer_project/build/bin/crash_analyzer(+0x86a5) [0x628c0ce616a5]
+","Implement comprehensive error handling","ML Analysis: 30.000000% confidence"

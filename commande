@@ -1,0 +1,35 @@
+Commandes d'exécution
+1 — Prérequis
+bashsudo apt-get install -y cmake ninja-build g++ libsqlite3-dev gdb
+pip3 install streamlit pandas plotly requests --break-system-packages
+2 — Compiler le simulateur
+bashcd crash_simulator_project
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Debug
+cmake --build . --parallel $(nproc)
+cd ..
+3 — Compiler l'analyseur
+bashcd crash_analyzer_project
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Debug
+cmake --build . --parallel $(nproc)
+cd ..
+4 — Configurer les coredumps (une seule fois)
+bashcd crash_simulator_project
+ulimit -c unlimited
+sudo bash scripts/setup_coredump.sh simulator_output/coredumps
+5 — Lancer le simulateur
+bashcd crash_simulator_project
+./build/bin/crash_simulator --config scenario.cfg
+6 — Lancer l'analyseur avec input_analyzer
+bashcd crash_analyzer_project
+./input_analyzer ../crash_simulator_project/simulator_output/coredumps \
+                 ../crash_simulator_project/simulator_output/crash_report.csv
+7 — Tests automatisés
+bash# Copier crash_simulator dans le bin de l'analyseur (requis par test_suite)
+cp ../crash_simulator_project/build/bin/crash_simulator build/bin/
+cp ../crash_simulator_project/build/bin/coredump_handler build/bin/
+./build/bin/test_suite
+8 — Dashboard
+bashexport ANTHROPIC_API_KEY=sk-ant-...
+streamlit run dashboard/dashboard.py
